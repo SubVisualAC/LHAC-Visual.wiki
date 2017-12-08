@@ -9,3 +9,5 @@
 
 2.
 >more to be added when i can be bothered
+
+Jump back [Home](https://github.com/SubVisualAC/LHAC-Visual/wiki)
